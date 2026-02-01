@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Optimisation pour mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🎵 Musique -->
+  <audio id="loveMusic" src="musique.mp3" loop></audio>
+
+  <!-- 💘 PAGE QUESTION -->
+  <div class="container" id="questionPage">
+    <h1>💖 Tu veux être ma Valentine ? 💖</h1>
+
+    <div class="buttons">
+      <button id="yesBtn">Oui 💕</button>
+      <button id="noBtn">Non 😢</button>
+    </div>
+
+    <!-- Texte tout petit en bas -->
+    <p class="small-text">Non seems a bit shy</p>
+  </div>
+
+  <!-- 🎉 PAGE OUI -->
+  <div class="container hidden" id="yesPage">
+    <h1>YAAAYYYY 🎉💖</h1>
+
+    <!-- GIF universel qui marche -->
+    <img 
+ src="happy.gif" alt="happy celebration">
+
+    
+  </div>
+
+  <!-- 🎆 Feux d’artifice -->
+  <canvas id="fireworks"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

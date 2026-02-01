@@ -1,0 +1,96 @@
+/* 🌸 Style global */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Comic Sans MS', cursive;
+  padding: 20px;
+}
+
+/* 📦 Conteneur */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* 💖 Titre */
+h1 {
+  color: #ff69b4;
+  font-size: 1.8rem;
+}
+
+/* 🔘 Zone boutons */
+.buttons {
+  margin-top: 30px;
+  position: relative;
+  height: 120px;
+}
+
+/* 🔘 Boutons */
+button {
+  padding: 15px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* 💕 OUI */
+#yesBtn {
+  background-color: #ff69b4;
+  color: white;
+}
+
+/* 😈 NON */
+#noBtn {
+  background-color: #ddd;
+  position: absolute;
+}
+
+/* 🙈 Caché */
+.hidden {
+  display: none;
+}
+
+/* 🖼️ GIF */
+img {
+  width: 100%;
+  max-width: 250px;
+  margin-top: 20px;
+}
+
+/* ✨ Texte tout petit en bas */
+.small-text {
+  font-size: 0.7rem;
+  color: #555;
+  margin-top: 15px;
+}
+
+/* 🎆 Feux d’artifice */
+#fireworks {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* 📱 Téléphone */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+}
